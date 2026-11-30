@@ -7,10 +7,10 @@
     "audit:css": "node scripts/css-dead-code.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.63.0",
-    "pdfjs-dist": "3.11.174",
-    "postcss": "8.4.47",
-    "postcss-selector-parser": "6.1.2"
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
+    "pdfjs-dist": "6.5.438",
+    "postcss": "8.5.34",
+    "postcss-selector-parser": "7.2.1"
   }
 }
